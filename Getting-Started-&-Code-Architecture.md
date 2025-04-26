@@ -49,7 +49,7 @@ This page explains:
 | onResults()            | Handles MediaPipe's detection output (filters right hand, draws hand, triggers sound)   |
 
 
-##🛠️ 4. Important Logic
+## 🛠️ 4. Important Logic
 * Right Hand Correction: Because webcam view is mirrored (scaleX(-1)), when MediaPipe says Left, it actually means user's right hand. We fix that:
 
 
